@@ -1,0 +1,29 @@
+POST http://localhost:3333/movies
+Content-Type: application/json
+
+
+{
+    "title": "Harri Potter",
+    "description": "The boy who lives",
+    "duration": 150
+}
+
+###
+
+GET http://localhost:3333/movies
+
+###
+
+PUT http://localhost:3333/movies/64f43182-3ddf-4454-b960-eeb1da7ebdce
+Content-Type: application/json
+
+
+{
+    "title": "Harry Potter 3",
+    "description": "The boy who lives 3",
+    "duration": 250
+}
+
+###
+
+DELETE http://localhost:3333/movies/5b9272b8-83d0-4ae3-b161-ea678be1e10e
